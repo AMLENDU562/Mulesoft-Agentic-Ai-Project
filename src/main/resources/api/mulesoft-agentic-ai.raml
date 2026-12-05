@@ -1,0 +1,59 @@
+#%RAML 1.0
+title: Agentic AI API
+version: v1
+
+types:
+  AgentRequest:
+    type: object
+    properties:
+      query: string
+      sessionId?: string
+      context?: object
+
+  AgentResponse:
+    type: object
+    properties:
+      response: string
+      sessionId: string
+      status: string
+
+
+
+/agent/session/{sessionId}:
+  delete:
+    description: Delete conversation session
+    responses:
+      200:
+        body:
+          application/json:
+            type: object
+      404:
+        body:
+          application/json:
+            type: object
+
+/agent/execute:
+  post:
+    description: Execute Agentic AI request
+    body:
+      application/json:
+        type: AgentRequest
+        example:
+          {
+            "query": "Summarize customer feedback",
+            "sessionId": "sess-12345",
+            "context": {
+              "source": "Salesforce"
+            }
+          }
+    responses:
+      200:
+        body:
+          application/json:
+            type: AgentResponse
+            example:
+              {
+                "response": "Customer feedback indicates high satisfaction with delivery times.",
+                "sessionId": "sess-12345",
+                "status": "SUCCESS"
+              }

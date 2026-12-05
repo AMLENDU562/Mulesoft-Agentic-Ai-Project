@@ -1,0 +1,70 @@
+
+# --------------------------------------------------
+# Java
+# --------------------------------------------------
+*.class
+*.jar
+*.war
+*.ear
+
+# --------------------------------------------------
+# Eclipse
+# --------------------------------------------------
+*.pydevproject
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.project
+.classpath
+.externalToolBuilders/
+*.launch
+.cproject
+.buildpath
+
+# --------------------------------------------------
+# MuleSoft and Anypoint Studio
+# --------------------------------------------------
+target/
+.mule/
+.tooling-project
+
+# --------------------------------------------------
+# Anypoint Code Builder and VS Code
+# --------------------------------------------------
+.vscode/
+
+# --------------------------------------------------
+# Generated DataWeave Playground resources
+# --------------------------------------------------
+src/test/resources/embedded-dw_*/
+
+# --------------------------------------------------
+# Sensitive configuration files
+# --------------------------------------------------
+configuration.json
+config.properties
+.env
+.env.*
+!.env.example
+
+# --------------------------------------------------
+# Logs
+# --------------------------------------------------
+*.log
+velocity.log
+
+# --------------------------------------------------
+# Operating system files
+# --------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.git-backup/
